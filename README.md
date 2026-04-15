@@ -141,3 +141,9 @@ Node 20 shipped a global `fetch`, so the runtime HTTP client costs zero bytes of
 ## License
 
 MIT
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 dev.to: https://dev.to/sendotltd/i-built-a-cli-runner-for-vs-codes-http-files-in-500-lines-of-typescript-4oc0
+<!-- /sen-publish:links -->

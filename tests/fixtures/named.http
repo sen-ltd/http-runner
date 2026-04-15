@@ -1,0 +1,10 @@
+### Alpha
+# @name alpha
+GET https://example.com/a
+
+### Beta
+# @name beta
+GET https://example.com/b
+
+### Gamma (unnamed)
+GET https://example.com/c

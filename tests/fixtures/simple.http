@@ -1,0 +1,9 @@
+### Fetch the homepage
+GET https://example.com
+Accept: text/html
+
+### Post a thing
+POST https://example.com/api/things
+Content-Type: application/json
+
+{"name": "widget", "count": 3}

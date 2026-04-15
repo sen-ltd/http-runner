@@ -1,0 +1,7 @@
+@host = https://api.example.com
+@version = v2
+
+### Get users
+GET {{host}}/{{version}}/users
+Authorization: Bearer {{$env.API_TOKEN}}
+
